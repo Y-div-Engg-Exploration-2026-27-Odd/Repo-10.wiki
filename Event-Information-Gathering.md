@@ -1,1 +1,0 @@
-Gaming zone related details from the college event plan, previous gaming events
